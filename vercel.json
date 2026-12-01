@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "functions": {
+    "api/sorgu.js": {
+      "memory": 1024,
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    { "source": "/api/sorgu", "destination": "/api/sorgu.js" },
+    { "source": "/", "destination": "/api/sorgu.js" }
+  ]
+}
