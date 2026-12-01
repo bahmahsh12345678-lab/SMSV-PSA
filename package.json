@@ -1,0 +1,23 @@
+
+---
+
+## 1️⃣ `package.json`
+
+```json
+{
+  "name": "supra-bomber",
+  "version": "1.0.0",
+  "description": "Supra SMS Bomber - Vercel API + Telegram Bot",
+  "main": "api/sorgu.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vercel": "^32.0.0"
+  }
+}
